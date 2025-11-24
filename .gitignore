@@ -1,0 +1,7 @@
+venv/
+.pytest_cache/
+.env
+app/__pycache__/
+app/rag/llm/__pycache__/
+app/routes/__pycache__/
+app/utils/__pycache__/
